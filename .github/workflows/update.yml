@@ -16,7 +16,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      # Always start from the latest main. A re-run otherwise checks out the
+      # commit its first attempt ran on, which is missing every count since.
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Count pulls
         run: python3 update.py

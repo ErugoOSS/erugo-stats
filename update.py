@@ -69,13 +69,20 @@ def main():
     badge = {"schemaVersion": 1, "label": "pulls", "message": short(total), "color": "blue"}
     (HERE / "pulls.json").write_text(json.dumps(badge, indent=2) + "\n")
 
+    # One line per day. Running it again on the same day replaces that day's
+    # line instead of adding a second one.
     history = HERE / "history.csv"
-    new_file = not history.exists()
-    with history.open("a", newline="") as f:
-        w = csv.writer(f)
-        if new_file:
-            w.writerow(["date", "dockerhub", "ghcr", "total"])
-        w.writerow([dt.date.today().isoformat(), hub, ghcr, total])
+    rows = []
+    if history.exists():
+        with history.open(newline="") as f:
+            rows = [r for r in csv.reader(f) if r]
+    if not rows:
+        rows = [["date", "dockerhub", "ghcr", "total"]]
+    today = dt.date.today().isoformat()
+    rows = [r for r in rows if r[0] != today]
+    rows.append([today, str(hub), str(ghcr), str(total)])
+    with history.open("w", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerows(rows)
 
 
 if __name__ == "__main__":

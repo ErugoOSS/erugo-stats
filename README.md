@@ -4,12 +4,12 @@ A daily count of pulls of the Erugo container image, added up across
 Docker Hub (`wardy784/erugo`) and GitHub Container Registry
 (`ghcr.io/erugooss/erugo`).
 
-A scheduled workflow runs [update.py](update.py) once a day. It writes:
+A scheduled workflow runs [update.py](update.py) every hour. It writes:
 
 - `pulls.json`, which the pulls badge in Erugo's README reads through shields.io
 - `history.csv`, a line per day with both counts, the total, and the UTC time
-  the counts were taken (`measured_at`). Scheduled runs often start hours
-  late, so the date alone doesn't say when.
+  the counts were taken (`measured_at`). Each run replaces the day's line, so
+  it holds the latest count for that day.
 
 The badge:
 

@@ -2,7 +2,9 @@ name: Update pull count
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    # Hourly. history.csv still keeps one line per day: each run replaces
+    # that day's line, so it ends up holding the day's latest count.
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -32,5 +34,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add pulls.json history.csv
-          git commit --allow-empty -m "Pull count for $(date -u +%F)"
+          git commit --allow-empty -m "Pull count for $(date -u +'%F %H:%M') UTC"
           git push

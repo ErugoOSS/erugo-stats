@@ -3,7 +3,8 @@
 
 Writes:
   pulls.json   shields.io endpoint data for the README badge
-  history.csv  one line per run: date, Docker Hub, GHCR, total
+  history.csv  one line per day: date, Docker Hub, GHCR, total, and when
+               the counts were taken (UTC, ISO 8601)
 
 Docker Hub has a public API for the total. GHCR has no API for download
 counts, so the number is read from the package's page on GitHub. If that
@@ -61,6 +62,9 @@ def short(n):
 
 
 def main():
+    # Scheduled runs often start hours late, so the date alone doesn't say
+    # when the count was taken. Record the time too.
+    now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     hub = dockerhub_pulls()
     ghcr = ghcr_pulls()
     total = hub + ghcr
@@ -76,11 +80,15 @@ def main():
     if history.exists():
         with history.open(newline="") as f:
             rows = [r for r in csv.reader(f) if r]
+    header = ["date", "dockerhub", "ghcr", "total", "measured_at"]
     if not rows:
-        rows = [["date", "dockerhub", "ghcr", "total"]]
-    today = dt.date.today().isoformat()
+        rows = [header]
+    elif "measured_at" not in rows[0]:
+        # Older file without the column: add it, left blank on the old lines.
+        rows = [header] + [r + [""] for r in rows[1:]]
+    today = now.date().isoformat()
     rows = [r for r in rows if r[0] != today]
-    rows.append([today, str(hub), str(ghcr), str(total)])
+    rows.append([today, str(hub), str(ghcr), str(total), now.strftime("%Y-%m-%dT%H:%M:%SZ")])
     with history.open("w", newline="") as f:
         csv.writer(f, lineterminator="\n").writerows(rows)
 

@@ -7,7 +7,9 @@ Docker Hub (`wardy784/erugo`) and GitHub Container Registry
 A scheduled workflow runs [update.py](update.py) once a day. It writes:
 
 - `pulls.json`, which the pulls badge in Erugo's README reads through shields.io
-- `history.csv`, a line per day with both counts and the total
+- `history.csv`, a line per day with both counts, the total, and the UTC time
+  the counts were taken (`measured_at`). Scheduled runs often start hours
+  late, so the date alone doesn't say when.
 
 The badge:
 

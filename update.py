@@ -5,6 +5,7 @@ Writes:
   pulls.json   shields.io endpoint data for the README badge
   history.csv  one line per day: date, Docker Hub, GHCR, total, and when
                the counts were taken (UTC, ISO 8601)
+  charts/      the README's charts, redrawn from history.csv (charts.py)
 
 Docker Hub has a public API for the total. GHCR has no API for download
 counts, so the number is read from the package's page on GitHub. If that
@@ -20,6 +21,8 @@ import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
+
+import charts
 
 DOCKERHUB = "https://hub.docker.com/v2/repositories/wardy784/erugo/"
 GHCR_PAGE = "https://github.com/orgs/ErugoOSS/packages/container/package/erugo"
@@ -91,6 +94,8 @@ def main():
     rows.append([today, str(hub), str(ghcr), str(total), now.strftime("%Y-%m-%dT%H:%M:%SZ")])
     with history.open("w", newline="") as f:
         csv.writer(f, lineterminator="\n").writerows(rows)
+
+    charts.main()
 
 
 if __name__ == "__main__":

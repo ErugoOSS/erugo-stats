@@ -3,7 +3,7 @@
 <g style="font-variant-numeric: tabular-nums">
 <text x="0.0" y="22.0" fill="#efefef" font-size="17" text-anchor="start" font-weight="600">Pulls per day</text>
 <text x="0.0" y="44.0" fill="#9c9c9c" font-size="13" text-anchor="start">Docker Hub and GHCR on their own scales, since counting began</text>
-<text x="0.0" y="82.0" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">Docker Hub  ·  4,241 on 17 Dec</text>
+<text x="0.0" y="82.0" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">Docker Hub  ·  4,223 on 17 Dec</text>
 <line x1="72" x2="776" y1="224.0" y2="224.0" stroke="#474747" stroke-width="1"/>
 <text x="64.0" y="228.0" fill="#9c9c9c" font-size="12" text-anchor="end">0</text>
 <line x1="72" x2="776" y1="164.0" y2="164.0" stroke="#303030" stroke-width="1"/>
@@ -26,8 +26,8 @@
 <path d="M625.1,224.0V133.1A4.0,4.0 0 0 1 629.1,129.1H649.1A4.0,4.0 0 0 1 653.1,133.1V224.0Z" fill="#338ced"/>
 <path d="M664.2,224.0V176.7A4.0,4.0 0 0 1 668.2,172.7H688.2A4.0,4.0 0 0 1 692.2,176.7V224.0Z" fill="#338ced"/>
 <path d="M703.3,224.0V177.6A4.0,4.0 0 0 1 707.3,173.6H727.3A4.0,4.0 0 0 1 731.3,177.6V224.0Z" fill="#338ced"/>
-<path d="M742.4,224.0V177.1A4.0,4.0 0 0 1 746.4,173.1H766.4A4.0,4.0 0 0 1 770.4,177.1V224.0Z" fill="#338ced"/>
-<text x="0.0" y="264.0" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">GHCR  ·  465 on 17 Dec</text>
+<path d="M742.4,224.0V177.3A4.0,4.0 0 0 1 746.4,173.3H766.4A4.0,4.0 0 0 1 770.4,177.3V224.0Z" fill="#338ced"/>
+<text x="0.0" y="264.0" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">GHCR  ·  449 on 17 Dec</text>
 <line x1="72" x2="776" y1="406.0" y2="406.0" stroke="#474747" stroke-width="1"/>
 <text x="64.0" y="410.0" fill="#9c9c9c" font-size="12" text-anchor="end">0</text>
 <line x1="72" x2="776" y1="366.0" y2="366.0" stroke="#303030" stroke-width="1"/>
@@ -52,7 +52,7 @@
 <path d="M625.1,406.0V300.9A4.0,4.0 0 0 1 629.1,296.9H649.1A4.0,4.0 0 0 1 653.1,300.9V406.0Z" fill="#338ced"/>
 <path d="M664.2,406.0V325.7A4.0,4.0 0 0 1 668.2,321.7H688.2A4.0,4.0 0 0 1 692.2,325.7V406.0Z" fill="#338ced"/>
 <path d="M703.3,406.0V320.1A4.0,4.0 0 0 1 707.3,316.1H727.3A4.0,4.0 0 0 1 731.3,320.1V406.0Z" fill="#338ced"/>
-<path d="M742.4,406.0V317.0A4.0,4.0 0 0 1 746.4,313.0H766.4A4.0,4.0 0 0 1 770.4,317.0V406.0Z" fill="#338ced"/>
+<path d="M742.4,406.0V320.2A4.0,4.0 0 0 1 746.4,316.2H766.4A4.0,4.0 0 0 1 770.4,320.2V406.0Z" fill="#338ced"/>
 <text x="91.6" y="426.0" fill="#9c9c9c" font-size="12" text-anchor="middle">30 Nov</text>
 <text x="365.3" y="426.0" fill="#9c9c9c" font-size="12" text-anchor="middle">7 Dec</text>
 <text x="639.1" y="426.0" fill="#9c9c9c" font-size="12" text-anchor="middle">14 Dec</text>

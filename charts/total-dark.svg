@@ -2,25 +2,27 @@
 <title>Total pulls</title>
 <g style="font-variant-numeric: tabular-nums">
 <text x="0.0" y="22.0" fill="#efefef" font-size="17" text-anchor="start" font-weight="600">Total pulls</text>
-<text x="0.0" y="44.0" fill="#9c9c9c" font-size="13" text-anchor="start">Docker Hub and GHCR added together, up to 23 Dec 2026 00:29 UTC</text>
+<text x="0.0" y="44.0" fill="#9c9c9c" font-size="13" text-anchor="start">Docker Hub and GHCR added together, up to 23 Dec 2026 07:16 UTC</text>
 <line x1="72" x2="704" y1="256.0" y2="256.0" stroke="#474747" stroke-width="1"/>
 <text x="64.0" y="260.0" fill="#9c9c9c" font-size="12" text-anchor="end">1.25M</text>
-<line x1="72" x2="704" y1="196.7" y2="196.7" stroke="#303030" stroke-width="1"/>
-<text x="64.0" y="200.7" fill="#9c9c9c" font-size="12" text-anchor="end">1.30M</text>
-<line x1="72" x2="704" y1="137.3" y2="137.3" stroke="#303030" stroke-width="1"/>
-<text x="64.0" y="141.3" fill="#9c9c9c" font-size="12" text-anchor="end">1.35M</text>
+<line x1="72" x2="704" y1="211.5" y2="211.5" stroke="#303030" stroke-width="1"/>
+<text x="64.0" y="215.5" fill="#9c9c9c" font-size="12" text-anchor="end">1.30M</text>
+<line x1="72" x2="704" y1="167.0" y2="167.0" stroke="#303030" stroke-width="1"/>
+<text x="64.0" y="171.0" fill="#9c9c9c" font-size="12" text-anchor="end">1.35M</text>
+<line x1="72" x2="704" y1="122.5" y2="122.5" stroke="#303030" stroke-width="1"/>
+<text x="64.0" y="126.5" fill="#9c9c9c" font-size="12" text-anchor="end">1.40M</text>
 <line x1="72" x2="704" y1="78.0" y2="78.0" stroke="#303030" stroke-width="1"/>
-<text x="64.0" y="82.0" fill="#9c9c9c" font-size="12" text-anchor="end">1.40M</text>
+<text x="64.0" y="82.0" fill="#9c9c9c" font-size="12" text-anchor="end">1.45M</text>
 <text x="73.6" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">30 Nov</text>
 <line x1="73.6" x2="73.6" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
-<text x="265.3" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">7 Dec</text>
-<line x1="265.3" x2="265.3" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
-<text x="457.0" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">14 Dec</text>
-<line x1="457.0" x2="457.0" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
-<text x="648.7" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">21 Dec</text>
-<line x1="648.7" x2="648.7" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
-<polyline points="72.0,221.3 89.0,216.4 124.9,208.9 158.2,202.6 187.9,195.2 224.0,187.6 251.4,182.3 280.4,176.6 309.0,171.0 338.9,165.4 363.4,160.6 384.6,156.4 423.0,149.1 456.8,137.4 473.1,131.4 497.4,126.5 538.5,118.2 565.2,112.8 590.0,107.5 620.3,101.3 648.2,93.7 674.9,86.0 698.1,80.2 704.0,78.5" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="704.0" cy="78.5" r="5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
-<text x="714.0" y="83.5" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">1,399,539</text>
+<text x="263.0" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">7 Dec</text>
+<line x1="263.0" x2="263.0" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
+<text x="452.3" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">14 Dec</text>
+<line x1="452.3" x2="452.3" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
+<text x="641.7" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">21 Dec</text>
+<line x1="641.7" x2="641.7" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
+<polyline points="72.0,230.0 88.8,226.3 124.3,220.7 157.1,216.0 186.5,210.4 222.2,204.7 249.2,200.7 277.8,196.5 306.1,192.2 335.7,188.0 359.8,184.5 380.8,181.3 418.8,175.8 452.1,167.1 468.2,162.6 492.3,158.9 532.9,152.6 559.2,148.6 583.8,144.6 613.7,139.9 641.2,134.2 667.7,128.5 690.5,124.1 704.0,121.6" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="704.0" cy="121.6" r="5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text x="714.0" y="126.6" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">1,401,015</text>
 </g>
 </svg>

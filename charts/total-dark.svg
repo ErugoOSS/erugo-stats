@@ -2,7 +2,7 @@
 <title>Total pulls</title>
 <g style="font-variant-numeric: tabular-nums">
 <text x="0.0" y="22.0" fill="#efefef" font-size="17" text-anchor="start" font-weight="600">Total pulls</text>
-<text x="0.0" y="44.0" fill="#9c9c9c" font-size="13" text-anchor="start">Docker Hub and GHCR added together, up to 23 Dec 2026 14:57 UTC</text>
+<text x="0.0" y="44.0" fill="#9c9c9c" font-size="13" text-anchor="start">Docker Hub and GHCR added together, up to 23 Dec 2026 20:42 UTC</text>
 <line x1="72" x2="704" y1="256.0" y2="256.0" stroke="#474747" stroke-width="1"/>
 <text x="64.0" y="260.0" fill="#9c9c9c" font-size="12" text-anchor="end">1.25M</text>
 <line x1="72" x2="704" y1="211.5" y2="211.5" stroke="#303030" stroke-width="1"/>
@@ -15,14 +15,14 @@
 <text x="64.0" y="82.0" fill="#9c9c9c" font-size="12" text-anchor="end">1.45M</text>
 <text x="73.6" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">30 Nov</text>
 <line x1="73.6" x2="73.6" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
-<text x="260.4" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">7 Dec</text>
-<line x1="260.4" x2="260.4" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
-<text x="447.2" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">14 Dec</text>
-<line x1="447.2" x2="447.2" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
-<text x="634.0" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">21 Dec</text>
-<line x1="634.0" x2="634.0" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
-<polyline points="72.0,230.0 88.6,226.3 123.5,220.7 156.0,216.0 184.9,210.4 220.2,204.7 246.8,200.7 275.1,196.5 303.0,192.2 332.1,188.0 355.9,184.5 376.6,181.3 414.1,175.8 447.0,167.1 462.9,162.6 486.6,158.9 526.6,152.6 552.6,148.6 576.8,144.6 606.4,139.9 633.5,134.2 659.6,128.5 682.2,124.1 704.0,120.1" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="704.0" cy="120.1" r="5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
-<text x="714.0" y="125.1" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">1,402,661</text>
+<text x="258.5" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">7 Dec</text>
+<line x1="258.5" x2="258.5" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
+<text x="443.4" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">14 Dec</text>
+<line x1="443.4" x2="443.4" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
+<text x="628.4" y="276.0" fill="#9c9c9c" font-size="12" text-anchor="middle">21 Dec</text>
+<line x1="628.4" x2="628.4" y1="256" y2="260" stroke="#474747" stroke-width="1"/>
+<polyline points="72.0,230.0 88.4,226.3 123.0,220.7 155.1,216.0 183.8,210.4 218.7,204.7 245.0,200.7 273.0,196.5 300.6,192.2 329.5,188.0 353.1,184.5 373.6,181.3 410.7,175.8 443.2,167.1 459.0,162.6 482.5,158.9 522.1,152.6 547.8,148.6 571.8,144.6 601.0,139.9 627.9,134.2 653.7,128.5 676.1,124.1 704.0,119.0" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="704.0" cy="119.0" r="5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text x="714.0" y="124.0" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">1,403,892</text>
 </g>
 </svg>
